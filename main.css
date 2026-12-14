@@ -1,0 +1,99 @@
+/* Плеер */
+#player {
+  width: 800px;
+  height: 600px;
+  box-shadow: 0 0 10px 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.js-video-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* Панель управления */
+.video-player-control {
+  background-color: black;
+  display: flex;
+  align-items: center;
+  column-gap: 4px;
+  padding-bottom: 5px;
+}
+
+.video-player-control:hover .slider {
+  opacity: 1;
+  transition-duration: 300ms;
+}
+
+.slider {
+  background-color: red;
+  opacity: 0;
+  transition-duration: 300ms;
+  transition-timing-function: ease-in;
+}
+
+/* Кнопки */
+.button-play-pause {
+  border-style: solid;
+  cursor: pointer;
+  background-color: transparent;
+  width: 35px;
+  height: 35px;
+  margin: ;
+  margin-bottom: ;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+}
+
+.button-mute-fulscreen {
+  cursor: pointer;
+}
+
+
+/* Время */
+.time {
+  color: white;
+  font-family: 'Roboto';
+  align-items: center;
+}
+
+.js-current-time {
+  display: flex;
+  gap: 10px;
+}
+
+/* Прогресс-бар */
+.progress-wrapper {
+  flex-grow: 1;
+}
+
+.js-progress {
+  background-color: grey;
+  margin: px;
+  border-radius: 20px;
+  display: flex;
+}
+
+.js-progress-slider {
+  background-color: red;
+  height: 5px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.dot {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: white;
+  border-width: 3px;
+  box-shadow: 0 0 5px white;
+  flex-shrink: 0;
+  align-items: center;
+  margin: -10px;
+}
