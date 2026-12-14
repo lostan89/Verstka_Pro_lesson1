@@ -11,6 +11,10 @@
 
 ## Примеры
 
+<img width="804" height="602" alt="Снимок экрана 2026-12-14 в 21 10 47" src="https://github.com/user-attachments/assets/ce93ef2e-7fa9-454f-a8f1-25b342490b07" />
+
+Протестировать рабочий плеер по ссылке - https://lostan89.github.io/Verstka_Pro_lesson1/
+
 Два рабочих примера:
 
 - Страница с минимальными настройками — [example_min.html](./example_min.html)
