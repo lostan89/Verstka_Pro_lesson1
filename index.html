@@ -12,27 +12,27 @@
   <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div id="player">
-    <div class="js-video-container"></div>
-    <div class="video-player-control">
-      <button class="js-play-button button-play-pause"><i class="fa fa-play" aria-hidden="true"></i></button>
-      <button class="js-pause-button button-play-pause"><i class="fa fa-pause" aria-hidden="false"></i></button>
-      <button class="js-volume-button button-play-pause"><i class="fa fa-volume-off" aria-hidden="true"></i></button>
-      <button class="js-mute-button button-mute-fulscreen button-play-pause" hidden><i class="fa fa-volume-up" aria-hidden="true"></i></button>
-      <div class="progress-wrapper video-player-control">
+  <div id="player" class="video-player">
+    <div class="video-container js-video-container"></div>
+    <div class="vp-flex-wrapper video-player-control">
+      <button class="js-play-button vp-button"><i class="fa fa-play" aria-hidden="true"></i></button>
+      <button class="js-pause-button vp-button"><i class="fa fa-pause" aria-hidden="false"></i></button>
+      <button class="js-volume-button vp-button"><i class="fa fa-volume-off" aria-hidden="true"></i></button>
+      <button class="js-mute-button vp-button" hidden><i class="fa fa-volume-up" aria-hidden="true"></i></button>
+      <div class="progress-wrapper vp-flex-wrapper">
         <div class="time js-current-time">
           <span class="js-current-time-value"></span>
         </div>
         <div class="progress-wrapper">
-          <div class="js-progress">
-            <div class="js-progress-slider">
+          <div class="progress js-progress">
+            <div class="progress-slider js-progress-slider">
               <span class="dot slider"></span>
             </div>
           </div>
         </div>
         <span class="time js-duration"></span>
       </div>
-      <button class="js-fullscreen-button button-mute-fulscreen button-play-pause"><i class="fa fa-arrows-alt" aria-hidden="true"></i></button>
+      <button class="js-fullscreen-button vp-button"><i class="fa fa-arrows-alt" aria-hidden="true"></i></button>
     </div>
   </div>
 
